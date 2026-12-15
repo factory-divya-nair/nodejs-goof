@@ -57,6 +57,12 @@
   "overrides": {
     "pac-resolver": {
       "netmask": "2.0.2"
+    },
+    "foreground-child": {
+      "cross-spawn": "6.0.10"
+    },
+    "term-size": {
+      "cross-spawn": "6.0.10"
     }
   }
 }
