@@ -69,6 +69,9 @@
     },
     "typeorm": {
       "mongodb": "$mongodb"
+    },
+    "request": {
+      "form-data": "2.5.6"
     }
   }
 }
